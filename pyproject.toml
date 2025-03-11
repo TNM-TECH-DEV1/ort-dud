@@ -1,0 +1,24 @@
+[project]
+name            = "onnxruntime"
+version         = "1.18.2+qnn"
+description     = "onnxruntime mock"
+authors         = [{ "name" = "Scenera", "email" = "info@scenera.net" }]
+license.file    = "LICENSE"
+
+readme          = "README.md"
+requires-python = ">=3.8"
+classifiers     = ["Private :: Do Not Upload",
+                   "Operating System :: Unix",
+                   "Development Status :: 2 - Pre-Alpha",
+                   "Programming Language :: Python :: 3 :: Only",
+                   "Topic :: Software Development :: Libraries"]
+
+dependencies    = ["onnxruntime-qnn"]
+
+[project.urls]
+"Homepage"      = "https://github.com/Scenerainc/onyx-scenera/tree/main/docker/qnn/onnxruntime"
+"Issues"        = "https://github.com/SceneraInc/onyx-scenera/issues"
+
+[build-system]
+build-backend   = "setuptools.build_meta"
+requires        = ["setuptools"]

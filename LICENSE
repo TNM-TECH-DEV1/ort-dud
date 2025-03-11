@@ -1,0 +1,5 @@
+This package is a 'dud', it's intention
+is to ensure the actual onnxruntime is not installed,
+i.e. a placeholder
+
+For details about the actual package: [onnxruntime](https://onnxruntime.ai)

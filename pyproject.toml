@@ -1,10 +1,9 @@
 [project]
 name            = "onnxruntime"
-dynamic         = ["version"]
+dynamic         = ["version",]
 description     = "onnxruntime dud/fake"
 authors         = [{ "name" = "Scenera", "email" = "info@scenera.net" }]
 license.file    = "LICENSE"
-
 readme          = "README.md"
 requires-python = ">=3"
 classifiers     = ["Private :: Do Not Upload",
@@ -12,8 +11,8 @@ classifiers     = ["Private :: Do Not Upload",
 dependencies    = []
 
 [project.optional-dependencies]
-QNN             = ["onnxruntime-qnn"]
-GPU             = ["onnxruntime-gpu"]
+qnn             = ["onnxruntime-qnn"]
+gpu             = ["onnxruntime-gpu"]
 
 [tools]
 setuptools_scm  = {}
@@ -31,3 +30,4 @@ requires        = ["pip            >= 20",
                    "wheel          >= 0.43",
                    "setuptools     >= 70",
                    "setuptools-scm >= 8",]
+

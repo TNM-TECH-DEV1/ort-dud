@@ -1,24 +1,33 @@
 [project]
 name            = "onnxruntime"
-version         = "1.18.2+qnn"
-description     = "onnxruntime mock"
+dynamic         = ["version"]
+description     = "onnxruntime dud/fake"
 authors         = [{ "name" = "Scenera", "email" = "info@scenera.net" }]
 license.file    = "LICENSE"
 
 readme          = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3"
 classifiers     = ["Private :: Do Not Upload",
-                   "Operating System :: Unix",
-                   "Development Status :: 2 - Pre-Alpha",
-                   "Programming Language :: Python :: 3 :: Only",
-                   "Topic :: Software Development :: Libraries"]
+                   "Development Status :: 7 - Inactive",]
+dependencies    = []
 
-dependencies    = ["onnxruntime-qnn"]
+[project.optional-dependencies]
+QNN             = ["onnxruntime-qnn"]
+GPU             = ["onnxruntime-gpu"]
+
+[tools]
+setuptools_scm  = {}
+
+[tool.setuptools]
+dynamic         = {}
 
 [project.urls]
-"Homepage"      = "https://github.com/Scenerainc/onyx-scenera/tree/main/docker/qnn/onnxruntime"
-"Issues"        = "https://github.com/SceneraInc/onyx-scenera/issues"
+"Homepage"      = "https://github.com/Scenerainc/ort-dud"
+"Issues"        = "https://github.com/SceneraInc/ort-dud/issues"
 
 [build-system]
 build-backend   = "setuptools.build_meta"
-requires        = ["setuptools"]
+requires        = ["pip            >= 20",
+                   "wheel          >= 0.43",
+                   "setuptools     >= 70",
+                   "setuptools-scm >= 8",]
